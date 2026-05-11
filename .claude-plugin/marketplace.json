@@ -145,6 +145,12 @@
       },
       "source": "./plugins/security-guidance",
       "category": "security"
+    },
+    {
+      "name": "neonpanel",
+      "description": "E-commerce intelligence suite for Amazon sellers — 8 specialist agents for operations, supply chain, marketing, accounting, forecasting, and financial analysis.",
+      "source": "./plugins/neonpanel",
+      "category": "data-analysis"
     }
   ]
 }
